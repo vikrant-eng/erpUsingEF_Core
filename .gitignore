@@ -1,0 +1,58 @@
+## Build results
+erpApp/bin/
+erpApp/obj/
+
+## Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Rider / JetBrains
+.idea/
+*.DotSettings.user
+
+## ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+## Logs
+*.log
+
+## Publish output
+erpApp/publish/
+erpApp/wwwroot/lib/
+
+## Environment files
+# appsettings.Development.json
+# appsettings.*.local.json
+
+## User secrets
+secrets.json
+
+## OS files
+.DS_Store
+Thumbs.db
+
+## NuGet
+erpApp/*.nupkg
+erpApp/packages/
+erpApp/*.snupkg
+erpApp/.nuget/
+
+## EF Core
+erpApp/Migrations/*Designer.cs
+erpApp/Migrations/*Snapshot.cs
+
+## Node (if used in frontend)
+node_modules/
+
+## Docker
+docker-compose.override.yml
+
+## Test results
+TestResults/
+
+## Coverage
+coverage/
+*.coverage
